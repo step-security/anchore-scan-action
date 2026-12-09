@@ -1,4 +1,5 @@
 name: "Anchore Container Scan"
+author: step-security
 description: "Scan docker containers with Grype for vulnerabilities"
 branding:
   color: blue

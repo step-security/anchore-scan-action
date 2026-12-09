@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "anchore/scan-action",
-    "synced_tag": "v7.4.2",
-    "synced_commit": "27805bf3b4e84b4a5c980df22ed233c00390a439",
+    "synced_tag": "v7.4.3",
+    "synced_commit": "11983a512817154c80a9db660c1a184be7513ed6",
     "archived": false
   },
   "build": {
