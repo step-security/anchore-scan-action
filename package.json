@@ -1,7 +1,7 @@
 {
 	"name": "@step-security/anchore-scan-action",
 	"private": true,
-	"version": "7.4.2",
+	"version": "7.4.3",
 	"description": "Anchore image scan github action",
 	"type": "module",
 	"main": "index.js",
