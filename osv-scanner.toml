@@ -1,0 +1,7 @@
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "ReDoS requires attacker-controlled glob pattern with /../; minimatch is only called with cacheDir (a path from grype config output, not user input)"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "Only affects minimatch.escape(); @actions/glob uses Minimatch() + .match() and never calls escape()"
