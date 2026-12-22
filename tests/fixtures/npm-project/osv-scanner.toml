@@ -69,3 +69,55 @@ reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project
 [[IgnoredVulns]]
 id = "GHSA-w8wr-v893-vjvp"
 reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-343g-5v7x-x325"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-5qxq-cgm8-6j7r"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-7c32-79xj-j3jp"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-9239-v992-p74f"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-9hmx-4f52-v64x"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-ffhw-4r4q-5cwv"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-gvrf-jx37-rjv5"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-hqgx-p3r3-2cfg"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-mhqm-9wj8-w7r4"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-mpg7-vg3p-wc3m"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-qv2w-fc3h-pm27"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-wpwg-r92p-fjjh"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
+
+[[IgnoredVulns]]
+id = "GHSA-xm6h-2993-3ch9"
+reason = "Vulnerability in test fixture (tar@6.1.0 in tests/fixtures/npm-project), not used in production"
